@@ -1,0 +1,13 @@
+{
+    "Lua.diagnostics.globals": [
+        "love",
+        "Timer",
+        "GameState",
+        "System"
+    ],
+    "Lua.diagnostics.disable": [
+        "deprecated",
+        "param-type-mismatch",
+        "missing-parameter"
+    ]
+}
